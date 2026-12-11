@@ -1,0 +1,33 @@
+name: world-manuscripts
+on:
+  schedule: [{ cron: '43 4 * * 1' }]   # UTC, weekly
+  push:
+    branches: [main]
+    paths: ['tools/world_manuscripts.py', 'tools/places.py', 'tools/photos.py', 'tools/logos.py', 'tools/iima.py', '.github/workflows/world-manuscripts.yml']
+  workflow_dispatch:
+permissions: { contents: write }
+# logos and world jobs both rewrite the logos: run them one at a time (only these two, so a queued run is never cancelled)
+concurrency: { group: data-writes, cancel-in-progress: false }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60  # a few dozen Wikidata queries; stop a stuck run well before the 6 h default
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }  # latest branch head, not the commit that queued this run
+      - run: python3 tools/world_manuscripts.py data/world-manuscripts.json
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install numpy && python3 tools/places.py data/world-manuscripts.json data/manuscripts.json
+        continue-on-error: true  # cities and states are extras: a failure here must not lose the refreshed map
+      - run: python3 tools/photos.py data/world-manuscripts.json data/manuscripts.json
+        continue-on-error: true  # photos are extras too
+      - run: pip install pillow && python3 tools/logos.py data/manuscripts.json
+        continue-on-error: true  # logos are extras too
+      - run: python3 tools/iima.py manuscripts
+        continue-on-error: true  # IIMA's Archives on India rows that Wikidata lacks
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/world-manuscripts.json data/iima.json data/manuscripts.json assets/logos data/logos.json
+          git diff --cached --quiet || (git commit -m 'Refresh world manuscript collections from Wikidata' && git pull --rebase -X theirs && git push)
