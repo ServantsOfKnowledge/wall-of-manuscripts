@@ -1,6 +1,6 @@
 name: news
 on:
-  schedule: [{ cron: '17 1 * * *' }]   # UTC, daily (6:47 AM in India)
+  schedule: [{ cron: '17 1 * * *' }]   # UTC, daily, 6:47 AM in India
   push:
     branches: [main]
     paths: ['tools/news.py', '.github/workflows/news.yml']

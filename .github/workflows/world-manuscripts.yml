@@ -1,6 +1,6 @@
 name: world-manuscripts
 on:
-  schedule: [{ cron: '43 4 * * 1' }]   # UTC, weekly
+  schedule: [{ cron: '43 4 * * 1' }]   # UTC, weekly (Mondays)
   push:
     branches: [main]
     paths: ['tools/world_manuscripts.py', 'tools/places.py', 'tools/photos.py', 'tools/logos.py', 'tools/iima.py', '.github/workflows/world-manuscripts.yml']
