@@ -1,1 +1,122 @@
-{}
+{
+"asb": {
+"from": "https://www.asiaticsociety.org.in/templates/allrounder3/favicon.ico",
+"src": "assets/logos/asb.ico"
+},
+"beinecke": {
+"from": "https://beinecke.library.yale.edu/themes/custom/yl26/images/apple-touch-icon.png?v=1796045422",
+"src": "assets/logos/beinecke.png"
+},
+"bibalex": {
+"from": "https://icons.duckduckgo.com/ip3/www.bibalex.org.ico",
+"src": "assets/logos/bibalex.ico"
+},
+"biruni": {
+"from": "https://beruni.uz/images/uzflagico.jpg",
+"src": "assets/logos/biruni.jpg"
+},
+"bl": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/BritishLibrary.svg/330px-BritishLibrary.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/bl.png"
+},
+"bodleian": {
+"from": "https://www.bodleian.ox.ac.uk/sites/default/files/styles/apple-touch-icon-180x180/public/bodreader/site-favicon/bod-favicon.png?itok=N2Q-BZFM",
+"src": "assets/logos/bodleian.png"
+},
+"bori": {
+"from": "https://bori.ac.in/wp-content/uploads/2022/03/bori-favicon.ico",
+"src": "assets/logos/bori.ico"
+},
+"chester": {
+"from": "https://chesterbeatty.ie/favicon.ico",
+"src": "assets/logos/chester.ico"
+},
+"cul": {
+"from": "https://assets.webplatform.apps.cam.ac.uk/v1-latest/images/logo/favicon/apple-touch-icon.png",
+"src": "assets/logos/cul.png"
+},
+"dllm": {
+"from": "https://blog.crossasia.org/wp-content/uploads/2016/05/favicon.png",
+"src": "assets/logos/dllm.png"
+},
+"eap": {
+"from": "https://eap.bl.uk/themes/custom/eap/favicon.ico",
+"src": "assets/logos/eap.ico"
+},
+"ecodices": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Logo_d%27e-codices.jpg/330px-Logo_d%27e-codices.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/ecodices.jpg"
+},
+"hab": {
+"from": "https://www.hab.de/wp-content/uploads/2020/11/cropped-HAB_Logo_small_favicon_512px512-180x180.png",
+"src": "assets/logos/hab.png"
+},
+"hmml": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/HMML_Logo_Black.png/330px-HMML_Logo_Black.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/hmml.png"
+},
+"iom": {
+"from": "https://www.orientalstudies.ru/rus/images/favicon.ico",
+"src": "assets/logos/iom.ico"
+},
+"kekelidze": {
+"from": "https://manuscript.ge/assets/images/logo.svg",
+"src": "assets/logos/kekelidze.svg"
+},
+"koba": {
+"from": "https://www.kobatirth.org/wp-content/uploads/2022/11/koba-tirth-main-1.png",
+"src": "assets/logos/koba.webp"
+},
+"laurenziana": {
+"from": "https://www.bmlonline.it/wp-content/uploads/2019/02/logobml.png",
+"src": "assets/logos/laurenziana.png"
+},
+"ltwa": {
+"from": "https://www.ltwa.net/wp-content/uploads/2026/09/site-icon-512-300x300.webp",
+"src": "assets/logos/ltwa.webp"
+},
+"matenadaran": {
+"from": "https://matenadaran.am/wp-content/uploads/2025/12/cropped-cropped-logo-dark-CcuDVeZ2-180x180.png",
+"src": "assets/logos/matenadaran.png"
+},
+"nlb": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/National_library_of_bhutan-dz.svg/330px-National_library_of_bhutan-dz.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/nlb.png"
+},
+"nlt": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_of_the_National_Library_of_Thailand.svg/330px-Logo_of_the_National_Library_of_Thailand.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/nlt.png"
+},
+"palafoxiana": {
+"from": "https://palafoxiana.com/wp-content/themes/palafoxiana/images/favicon.ico",
+"src": "assets/logos/palafoxiana.ico"
+},
+"pnri": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Perpustakaan_Nasional_Republik_Indonesia_insignia.svg/330px-Perpustakaan_Nasional_Republik_Indonesia_insignia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/pnri.png"
+},
+"shrine": {
+"from": "https://www.imj.org.il/favicon.ico",
+"src": "assets/logos/shrine.ico"
+},
+"sok": {
+"from": "https://servantsofknowledge.in/assets/icons/apple-touch-icon.png",
+"src": "assets/logos/sok.png"
+},
+"stgall": {
+"from": "https://stiftsbezirk.ch/favicon.ico",
+"src": "assets/logos/stgall.ico"
+},
+"tcd": {
+"from": "https://www.tcd.ie/favicon.ico?v=3",
+"src": "assets/logos/tcd.ico"
+},
+"tianyi": {
+"from": "https://www.tianyige.com.cn/static/media/favicon.14d2bea0.ico",
+"src": "assets/logos/tianyi.ico"
+},
+"vatican": {
+"from": "https://icons.duckduckgo.com/ip3/www.vaticanlibrary.va.ico",
+"src": "assets/logos/vatican.ico"
+}
+}
