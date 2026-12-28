@@ -8,7 +8,7 @@
 "src": "assets/logos/beinecke.png"
 },
 "bibalex": {
-"from": "https://www.bibalex.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.bibalex.org.ico",
 "src": "assets/logos/bibalex.ico"
 },
 "biruni": {
@@ -65,7 +65,7 @@
 },
 "koba": {
 "from": "https://www.kobatirth.org/wp-content/uploads/2022/11/koba-tirth-main-1.png",
-"src": "assets/logos/koba.webp"
+"src": "assets/logos/koba.png"
 },
 "laurenziana": {
 "from": "https://www.bmlonline.it/wp-content/uploads/2019/02/logobml.png",
@@ -76,7 +76,7 @@
 "src": "assets/logos/ltwa.webp"
 },
 "matenadaran": {
-"from": "https://matenadaran.am/wp-content/uploads/2025/12/cropped-cropped-logo-dark-CcuDVeZ2-180x180.png",
+"from": "https://icons.duckduckgo.com/ip3/matenadaran.am.ico",
 "src": "assets/logos/matenadaran.png"
 },
 "nlb": {
